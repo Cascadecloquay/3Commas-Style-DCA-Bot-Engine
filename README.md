@@ -30,4 +30,4 @@
 Ready to start automated trading? Head over to the releases page to download the latest stable version of the engine:
 
 👉 **[Download Latest Release](../../releases)**
-                     
+                      
